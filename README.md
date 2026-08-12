@@ -18,7 +18,7 @@
 
 
 
-\# 📖 Project Overview
+\## 📖 Project Overview
 
 
 
@@ -42,7 +42,7 @@ This project was completed for the \*\*Theory and Practices in Statistical Model
 
 
 
-\# 🎯 Research Question
+\## 🎯 Research Question
 
 
 
@@ -54,7 +54,7 @@ This project was completed for the \*\*Theory and Practices in Statistical Model
 
 
 
-\# Objectives
+\## Objectives
 
 
 
@@ -74,7 +74,7 @@ This project was completed for the \*\*Theory and Practices in Statistical Model
 
 
 
-\# Dataset
+\## Dataset
 
 
 
@@ -82,7 +82,7 @@ This project was completed for the \*\*Theory and Practices in Statistical Model
 
 
 
-The dataset contains information about
+The dataset contains information about:
 
 
 
@@ -118,15 +118,15 @@ For this project, the analysis focused on:
 
 
 
-\# Methodology
+\## Methodology
 
 
 
-\## 1. Data Cleaning
+\### 1. Data Cleaning
 
 
 
-The dataset was cleaned before analysis by
+The dataset was cleaned before analysis by:
 
 
 
@@ -148,7 +148,7 @@ The dataset was cleaned before analysis by
 
 
 
-\## 2. Feature Engineering
+\### 2. Feature Engineering
 
 
 
@@ -156,7 +156,7 @@ A new engagement metric was created.
 
 
 
-\### Active Ratio
+\*\*Active Ratio\*\*
 
 
 
@@ -186,7 +186,7 @@ Higher values indicate greater active engagement.
 
 
 
-\## 3. Student Classification
+\### 3. Student Classification
 
 
 
@@ -202,7 +202,7 @@ Median Active Ratio = 0.8477412
 
 
 
-Students were classified as
+Students were classified as:
 
 
 
@@ -234,7 +234,7 @@ Using the median prevents one group from becoming much larger than the other and
 
 
 
-\# Descriptive Analytics
+\## Descriptive Analytics
 
 
 
@@ -242,7 +242,7 @@ The following analyses were performed.
 
 
 
-\### Dependent Variable
+\*\*Dependent Variable\*\*
 
 
 
@@ -256,7 +256,7 @@ to understand the distribution of exam scores.
 
 
 
-\### Independent Variable
+\*\*Independent Variable\*\*
 
 
 
@@ -270,7 +270,7 @@ to examine the distribution of Active Ratio.
 
 
 
-\### Group Comparisons
+\*\*Group Comparisons\*\*
 
 
 
@@ -288,7 +288,7 @@ to compare Active and Passive learners.
 
 
 
-\# Inferential Analytics
+\## Inferential Analytics
 
 
 
@@ -296,21 +296,17 @@ A \*\*Welch Two-Sample t-test\*\* was performed.
 
 
 
-\## Hypotheses
+\*\*Hypotheses\*\*
 
 
 
-\### Null Hypothesis (H₀)
-
-
+\*Null Hypothesis (H₀)\*
 
 The mean exam score is the same for Active and Passive learners.
 
 
 
-\### Alternative Hypothesis (H₁)
-
-
+\*Alternative Hypothesis (H₁)\*
 
 Active learners achieve higher mean exam scores.
 
@@ -320,7 +316,7 @@ Active learners achieve higher mean exam scores.
 
 
 
-\## Results
+\### Results
 
 
 
@@ -338,7 +334,7 @@ Active learners achieve higher mean exam scores.
 
 
 
-\### Conclusion
+\*\*Conclusion\*\*
 
 
 
@@ -346,7 +342,7 @@ The p-value is far below 0.001.
 
 
 
-Therefore,
+Therefore:
 
 
 
@@ -362,7 +358,7 @@ Students with higher active engagement achieve significantly higher exam scores.
 
 
 
-\# Predictive Analytics
+\## Predictive Analytics
 
 
 
@@ -378,7 +374,7 @@ Exam Score = β₀ + β₁(Active Ratio) + ε
 
 
 
-Purpose
+\*\*Purpose\*\*
 
 
 
@@ -398,7 +394,7 @@ The regression model showed a positive relationship between Active Ratio and Exa
 
 
 
-\# Key Findings
+\## Key Findings
 
 
 
@@ -416,7 +412,7 @@ The regression model showed a positive relationship between Active Ratio and Exa
 
 
 
-\# Technologies Used
+\## Technologies Used
 
 
 
@@ -442,7 +438,7 @@ The regression model showed a positive relationship between Active Ratio and Exa
 
 
 
-\# Project Structure
+\## Project Structure
 
 
 
@@ -478,25 +474,25 @@ The regression model showed a positive relationship between Active Ratio and Exa
 
 ├── figures/
 
-│   ── histogram\_exam\_score.png          
+│   ├── histogram\_exam\_score.png
 
-│   ── boxplot\_exam\_score.png            
+│   ├── boxplot\_exam\_score.png
 
-│   ── histogram\_active\_ratio.png        
+│   ├── histogram\_active\_ratio.png
 
-│   ── density\_active\_ratio.png          
+│   ├── density\_active\_ratio.png
 
-│   ── scatter\_learner\_type.png          
+│   ├── scatter\_learner\_type.png
 
-│   ── mean\_exam\_score\_bar.png           
+│   ├── mean\_exam\_score\_bar.png
 
-│   ── cdf\_exam\_scores.png               
+│   ├── cdf\_exam\_scores.png
 
-│   ── engagement\_bar\_chart.png         
+│   ├── engagement\_bar\_chart.png
 
-│   ── regression\_plot.png               
+│   ├── regression\_plot.png
 
-│   ── predicted\_scores\_plot.png
+│   └── predicted\_scores\_plot.png
 
 │
 
@@ -510,7 +506,7 @@ The regression model showed a positive relationship between Active Ratio and Exa
 
 
 
-\# Results Summary
+\## Results Summary
 
 
 
@@ -530,7 +526,7 @@ The regression model showed a positive relationship between Active Ratio and Exa
 
 
 
-\# Future Improvements
+\## Future Improvements
 
 
 
@@ -550,11 +546,11 @@ The regression model showed a positive relationship between Active Ratio and Exa
 
 
 
-\# Presentation
+\## Presentation
 
 
 
-The final presentation used for this study is included in this repository. It summarizes the research background, methodology, statistical analysis, results, and conclusions. :contentReference\[oaicite:0]{index=0}
+The final presentation used for this study is included in this repository. It summarizes the research background, methodology, statistical analysis, results, and conclusions.
 
 
 
@@ -562,7 +558,7 @@ The final presentation used for this study is included in this repository. It su
 
 
 
-\# Team
+\## Team
 
 
 
@@ -584,21 +580,11 @@ The final presentation used for this study is included in this repository. It su
 
 
 
-\# Academic Context
+\## Academic Context
 
 
 
 This project was completed as part of the \*\*Theory and Practices in Statistical Modelling\*\* module at Sri Lanka Institute of Information Technology (SLIIT).
 
 The repository is shared for educational and portfolio purposes.
-
-
-
-\---
-
-
-
-
-
-
 
